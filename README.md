@@ -20,8 +20,8 @@
 ### Тестирование
 
 Скриншоты результата работы программы 
-![Uploading Снимок экрана 2026-04-13 234540.png…]()
-![Uploading Снимок экрана 2026-024-13 234540.png…]()
+<img width="633" height="268" alt="Снимок экрана 2026-04-13 234540" src="https://github.com/user-attachments/assets/33723f70-67ca-44e7-bcc7-3506705d3222" />
+<img width="633" height="320" alt="Снимок экрана 2026-024-13 234540" src="https://github.com/user-attachments/assets/253f6093-6576-4004-99a9-8c079af8354c" />
 
 
 
@@ -41,6 +41,7 @@ Point double x, double y(координаты точки) Вычислить р�
 ### Тестирование
 
 Скриншоты результата работы программы
+
 <img width="464" height="95" alt="Снимок экрана 2026-04-13 212535" src="https://github.com/user-attachments/assets/cfd25f6b-d63a-4e2e-83ca-facdc0c8db03" />
 
 ## Задача 2
@@ -68,6 +69,7 @@ double(явная) – результатом является координа�
 ### Тестирование
 
 Скриншоты результата работы программы
+
 <img width="464" height="107" alt="Снимок экрана 2026-04-13 212535" src="https://github.com/user-attachments/assets/618d83b1-0d64-435f-81c2-ab5de40a99d7" />
 
 
